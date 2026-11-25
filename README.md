@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>commerceweb</h1>
+  <img width="160" height="160" alt="영무마켓" src="images/logo.png" />
+  <h1>영무마켓 (commerceweb)</h1>
   <p><strong>쇼핑몰 기능에 협업 필터링 추천과 Redis 캐시를 붙인 풀스택 커머스 서비스입니다.</strong></p>
   <p>상품 조회, 주문, 리뷰, 매출 통계와 내가 매긴 평점을 바탕으로 한 상품 추천을 만들었어요.<br/>
   혼자 만든 개인 프로젝트예요.</p>
@@ -16,6 +17,30 @@
 | **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) |
 | **Test** | ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white) ![Spring Security Test](https://img.shields.io/badge/Spring_Security_Test-6DB33F?style=flat&logo=spring&logoColor=white) |
 
+## 화면
+
+> 화면 속 상품, 계정, 주문은 시연용 가짜 데이터예요. 서비스를 로컬 Docker로 띄우고 직접 찍었어요.
+
+<table>
+  <tr>
+    <td align="center"><img src="images/screens/home.png" width="440" alt="홈"/><br/><sub>로그인 후 홈: 상품, 주문, 매출, 리뷰로 이동</sub></td>
+    <td align="center"><img src="images/screens/sales.png" width="440" alt="매출 통계"/><br/><sub>판매자 계정의 매출 통계 대시보드</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/screens/products.png" width="300" alt="상품 목록"/><br/><sub>카테고리별 상품 목록과 수량 선택</sub></td>
+    <td align="center"><img src="images/screens/orders.png" width="300" alt="내 주문"/><br/><sub>내 주문 관리: 누적 결제 금액, 리뷰 작성, 주문 취소</sub></td>
+  </tr>
+</table>
+
+추천 API는 평점 데이터가 있는 계정으로 호출하면 이렇게 응답해요 (`GET /api/recommendations?topN=5`, 상품 이름만 줄여서 옮겼어요).
+
+```
+에티오피아 원두 200g       평점 4.0 (1명)
+그릭요거트 6개입           평점 4.5 (2명)
+27인치 QHD 모니터          평점 5.0 (2명)
+보조배터리 20000mAh        평점 4.0 (1명)
+러닝화 에어쿠션            평점 5.0 (1명)
+```
 ## 주요 기능
 
 ### 1. 협업 필터링 추천
@@ -63,7 +88,7 @@ flowchart LR
 | 경로 | 내용 |
 |---|---|
 | `backend/api-server` | Spring Boot 서버. controller, service, repository, entity, dto, security/jwt, config |
-| `frontend` | React 앱. 홈, 상품, 주문, 리뷰 관리, 매출 통계, 로그인, 회원가입 페이지와 추천 섹션, 평점 모달 |
+| `frontend` | React 앱. 홈, 상품, 주문, 리뷰 관리, 매출 통계, 로그인, 회원가입 페이지와 평점 모달. 추천 섹션 컴포넌트는 있지만 아직 화면에 연결하지 않았어요 |
 | `docker-compose.yml` | PostgreSQL, Redis, backend, frontend |
 | `docker-compose.monitoring.yml`, `monitoring/` | 모니터링 설정 |
 | `scripts/deploy.sh` | 배포 스크립트 |
@@ -100,5 +125,5 @@ docker compose up -d
 ---
 
 <div align="center">
-  <sub>commerceweb · 개인 프로젝트</sub>
+  <sub>영무마켓 · 개인 프로젝트</sub>
 </div>
