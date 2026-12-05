@@ -2,6 +2,8 @@
 
 # 🛒 Commerce Web — 협업 필터링 추천 기반 쇼핑몰
 
+[![CI](https://github.com/happyzerojun/commerceweb-project/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/happyzerojun/commerceweb-project/actions/workflows/ci.yml)
+
 > 사용자의 평가 이력으로 **취향이 비슷한 사용자를 찾아 상품을 추천**하고, 추천 결과를 Redis에 캐싱하는 Spring Boot + React 쇼핑몰
 
 ![Java](https://img.shields.io/badge/Java_21-007396?logo=openjdk&logoColor=white)
