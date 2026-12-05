@@ -1,3 +1,5 @@
+<p align="center"><img width="160" height="160" alt="영무마켓" src="images/logo.png" /></p>
+
 # 🛒 Commerce Web — 협업 필터링 추천 기반 쇼핑몰
 
 > 사용자의 평가 이력으로 **취향이 비슷한 사용자를 찾아 상품을 추천**하고, 추천 결과를 Redis에 캐싱하는 Spring Boot + React 쇼핑몰
@@ -18,6 +20,21 @@
 | 나영준 담당 | 추천 시스템 · Redis 캐시, Spring Security/JWT 인증, 주문 · 리뷰 · 판매 통계 API, Docker Compose 인프라 및 AWS EC2 배포, 프론트엔드 화면 |
 
 ---
+
+## 화면
+
+> 화면 속 상품, 계정, 주문은 시연용 가짜 데이터예요. 서비스를 로컬 Docker로 띄우고 직접 찍었어요.
+
+<table>
+  <tr>
+    <td align="center"><img src="images/screens/home.png" width="440" alt="홈"/><br/><sub>로그인 후 홈: 상품, 주문, 매출, 리뷰로 이동</sub></td>
+    <td align="center"><img src="images/screens/sales.png" width="440" alt="매출 통계"/><br/><sub>판매자 계정의 매출 통계 대시보드</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/screens/products.png" width="300" alt="상품 목록"/><br/><sub>카테고리별 상품 목록과 수량 선택</sub></td>
+    <td align="center"><img src="images/screens/orders.png" width="300" alt="내 주문"/><br/><sub>내 주문 관리: 누적 결제 금액, 리뷰 작성, 주문 취소</sub></td>
+  </tr>
+</table>
 
 ## ✨ 주요 기능
 
