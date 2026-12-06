@@ -27,9 +27,9 @@
 
 > 화면 속 상품, 계정, 주문은 시연용 가짜 데이터예요. 서비스를 로컬 Docker로 띄우고 직접 찍었어요.
 
-**▶ 내레이션 시연 영상 (66초, 목소리·배경음 포함)** 로그인 → 카테고리 → 나만의 추천 → 구매 → 내 주문 → 판매자 매출 통계
+**▶ 내레이션 시연 영상 (61초, 목소리·배경음 포함)** 로그인 → 카테고리 → 나만의 추천 → 구매 → 내 주문 → 판매자 매출 통계
 
-https://github.com/user-attachments/assets/7d1b0dc4-4113-4740-8192-ed5fbdf3ea5d
+https://github.com/user-attachments/assets/fb41f6ea-44ae-48d2-a0b3-b27c468e5897
 
 <sub>재생이 안 되면 [영상 파일](docs/demo/narrated.mp4)을 열어 주세요.</sub>
 
