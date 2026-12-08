@@ -2,6 +2,8 @@
 
 # 🛒 Commerce Web — 협업 필터링 추천 기반 쇼핑몰
 
+[![CI](https://github.com/happyzerojun/commerceweb-project/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/happyzerojun/commerceweb-project/actions/workflows/ci.yml)
+
 > 사용자의 평가 이력으로 **취향이 비슷한 사용자를 찾아 상품을 추천**하고, 추천 결과를 Redis에 캐싱하는 Spring Boot + React 쇼핑몰
 
 ![Java](https://img.shields.io/badge/Java_21-007396?logo=openjdk&logoColor=white)
@@ -24,6 +26,18 @@
 ## 화면
 
 > 화면 속 상품, 계정, 주문은 시연용 가짜 데이터예요. 서비스를 로컬 Docker로 띄우고 직접 찍었어요.
+
+**▶ 내레이션 시연 영상 (61초, 목소리·배경음 포함)** 로그인 → 카테고리 → 나만의 추천 → 구매 → 내 주문 → 판매자 매출 통계
+
+https://github.com/user-attachments/assets/fb41f6ea-44ae-48d2-a0b3-b27c468e5897
+
+<sub>재생이 안 되면 [영상 파일](docs/demo/narrated.mp4)을 열어 주세요.</sub>
+
+<details><summary>GIF로 보기</summary>
+
+![시연 GIF](docs/demo/demo.gif)
+
+</details>
 
 <table>
   <tr>
